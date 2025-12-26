@@ -1,0 +1,13 @@
+body{
+    background-color: black;
+    color: antiquewhite;
+    
+}
+
+h1{
+  text-align: center;   
+}
+
+ol{
+    list-style: lower-alpha;
+}
